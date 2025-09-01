@@ -1,0 +1,468 @@
+<!DOCTYPE HTML>
+<html lang="ja" class="light" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>ファッジ</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon.svg">
+        <link rel="shortcut icon" href="favicon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/chrome.css">
+        <link rel="stylesheet" href="css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="highlight.css">
+        <link rel="stylesheet" href="tomorrow-night.css">
+        <link rel="stylesheet" href="ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "navy" : "light";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('light')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded "><a href="index.html"><strong aria-hidden="true">1.</strong> はじめに</a><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="prefaceJ.html"><strong aria-hidden="true">1.1.</strong> Preface</a></li></ol></li><li class="chapter-item expanded "><div><strong aria-hidden="true">2.</strong> 問題</div><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="01.html"><strong aria-hidden="true">2.1.</strong> 賛美歌の番号</a></li><li class="chapter-item "><a href="02.html"><strong aria-hidden="true">2.2.</strong> 追加の宿題</a></li><li class="chapter-item "><a href="03.html"><strong aria-hidden="true">2.3.</strong> クロススージパズル1</a></li><li class="chapter-item "><a href="04.html"><strong aria-hidden="true">2.4.</strong> 電話番号</a></li><li class="chapter-item "><a href="05.html"><strong aria-hidden="true">2.5.</strong> 最大容量</a></li><li class="chapter-item "><a href="06.html"><strong aria-hidden="true">2.6.</strong> ギルバート家とサリバン家</a></li><li class="chapter-item "><a href="07.html"><strong aria-hidden="true">2.7.</strong> 切手</a></li><li class="chapter-item "><a href="08.html"><strong aria-hidden="true">2.8.</strong> 完全な平方数</a></li><li class="chapter-item "><a href="09.html"><strong aria-hidden="true">2.9.</strong> ダンスチケット</a></li><li class="chapter-item "><a href="10.html"><strong aria-hidden="true">2.10.</strong> アステカの立方体</a></li><li class="chapter-item "><a href="11.html"><strong aria-hidden="true">2.11.</strong> サラの番号</a></li><li class="chapter-item "><a href="12.html"><strong aria-hidden="true">2.12.</strong> 百科事典</a></li><li class="chapter-item "><a href="13.html"><strong aria-hidden="true">2.13.</strong> ジムとジョー</a></li><li class="chapter-item "><a href="14.html"><strong aria-hidden="true">2.14.</strong> お釣りの計算</a></li><li class="chapter-item "><a href="15.html"><strong aria-hidden="true">2.15.</strong> 素数のコレクション</a></li><li class="chapter-item "><a href="16.html"><strong aria-hidden="true">2.16.</strong> ラッキーセブン</a></li><li class="chapter-item "><a href="17.html"><strong aria-hidden="true">2.17.</strong> テーブル</a></li><li class="chapter-item "><a href="18.html"><strong aria-hidden="true">2.18.</strong> 教授の鉄道切符</a></li><li class="chapter-item "><a href="19.html"><strong aria-hidden="true">2.19.</strong> 旗を掲げよう！</a></li><li class="chapter-item "><a href="20.html"><strong aria-hidden="true">2.20.</strong> ディゲットとトロウェル</a></li><li class="chapter-item "><a href="21.html"><strong aria-hidden="true">2.21.</strong> 数字遊び</a></li><li class="chapter-item "><a href="22.html"><strong aria-hidden="true">2.22.</strong> ジョーンズ家に追いつけ追い越せ</a></li><li class="chapter-item "><a href="23.html"><strong aria-hidden="true">2.23.</strong> 貯金箱</a></li><li class="chapter-item "><a href="24.html"><strong aria-hidden="true">2.24.</strong> 完全数</a></li><li class="chapter-item "><a href="25.html"><strong aria-hidden="true">2.25.</strong> シェヘラザードの物語</a></li><li class="chapter-item "><a href="26.html"><strong aria-hidden="true">2.26.</strong> メモリアルデーピクニック</a></li><li class="chapter-item "><a href="27.html"><strong aria-hidden="true">2.27.</strong> ロサンゼルスのヘックス教授</a></li><li class="chapter-item expanded "><a href="28.html" class="active"><strong aria-hidden="true">2.28.</strong> ファッジ</a></li><li class="chapter-item "><a href="29.html"><strong aria-hidden="true">2.29.</strong> クロススージパズル 2</a></li><li class="chapter-item "><a href="30.html"><strong aria-hidden="true">2.30.</strong> 周回の旅</a></li><li class="chapter-item "><a href="31.html"><strong aria-hidden="true">2.31.</strong> ジェイミーと彼の電卓</a></li><li class="chapter-item "><a href="32.html"><strong aria-hidden="true">2.32.</strong> 給与</a></li><li class="chapter-item "><a href="33.html"><strong aria-hidden="true">2.33.</strong> スパイの限界</a></li><li class="chapter-item "><a href="34.html"><strong aria-hidden="true">2.34.</strong> 奇妙なゲーム</a></li><li class="chapter-item "><a href="35.html"><strong aria-hidden="true">2.35.</strong> もっと切手</a></li><li class="chapter-item "><a href="36.html"><strong aria-hidden="true">2.36.</strong> ビー玉</a></li><li class="chapter-item "><a href="37.html"><strong aria-hidden="true">2.37.</strong> インチの平方</a></li><li class="chapter-item "><a href="38.html"><strong aria-hidden="true">2.38.</strong> みつばちの飛行</a></li><li class="chapter-item "><a href="39.html"><strong aria-hidden="true">2.39.</strong> またもや発見</a></li><li class="chapter-item "><a href="40.html"><strong aria-hidden="true">2.40.</strong> ヘックス夫人の買い物</a></li><li class="chapter-item "><a href="41.html"><strong aria-hidden="true">2.41.</strong> 猿とココナッツ</a></li><li class="chapter-item "><a href="42.html"><strong aria-hidden="true">2.42.</strong> 二つの家族</a></li><li class="chapter-item "><a href="43.html"><strong aria-hidden="true">2.43.</strong> 友愛数</a></li><li class="chapter-item "><a href="44.html"><strong aria-hidden="true">2.44.</strong> ヘックス夫妻のイギリス旅行</a></li><li class="chapter-item "><a href="45.html"><strong aria-hidden="true">2.45.</strong> 鉛の兵隊</a></li><li class="chapter-item "><a href="46.html"><strong aria-hidden="true">2.46.</strong> コンピュータ</a></li><li class="chapter-item "><a href="47.html"><strong aria-hidden="true">2.47.</strong> チャック・ア・ラック</a></li><li class="chapter-item "><a href="48.html"><strong aria-hidden="true">2.48.</strong> もっとビー玉</a></li><li class="chapter-item "><a href="49.html"><strong aria-hidden="true">2.49.</strong> 砲弾の山積み</a></li><li class="chapter-item "><a href="50.html"><strong aria-hidden="true">2.50.</strong> ファーマー・ワトキンスと悪魔</a></li></ol></li><li class="chapter-item expanded "><div><strong aria-hidden="true">3.</strong> プログラミングのコツ</div><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="variable.html"><strong aria-hidden="true">3.1.</strong> 変数</a></li><li class="chapter-item "><a href="angle.html"><strong aria-hidden="true">3.2.</strong> 角度</a></li><li class="chapter-item "><a href="string.html"><strong aria-hidden="true">3.3.</strong> 文字列</a></li><li class="chapter-item "><a href="accuracy.html"><strong aria-hidden="true">3.4.</strong> 精度</a></li><li class="chapter-item "><a href="runtime.html"><strong aria-hidden="true">3.5.</strong> 実行時間</a></li><li class="chapter-item "><a href="emulator.html"><strong aria-hidden="true">3.6.</strong> 補足</a></li></ol></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title"></h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="ファッジ"><a class="header" href="#ファッジ">ファッジ</a></h1>
+<p>ピッツ・アカデミーで最近騒動が起こりました。
+チャッキー・チャンクの部屋が夜中に襲われ、ポリーおばさんから送られた大きなファッジの箱が盗まれたのです。</p>
+<p>どんなに脅しても犯人は明らかになりませんでしたが、
+Beedle, DeVere, Farrer, Heeley, Lowell, Nanson, O'Toole, Strutt
+という特定の生徒たちは、その時間帯の行動を説明できませんでした。</p>
+<p>後日、匿名のメモが見つかり、わざと変えた筆跡でこう書かれていました：</p>
+<blockquote>
+<p>ある夜 みんながぐっすり眠っているとき<br />
+薄暗い廊下を 忍び足で通る影を見た<br />
+仲間を売るつもりはない<br />
+だが 彼の名前の文字を<br />
+数字に置き換えてみれば<br />
+最大の平方数になる者が犯人だ</p>
+</blockquote>
+<p>犯人は誰？</p>
+<p>訳註：
+fudge : 1. ファッジ《砂糖･バター･牛乳にチョコレートやバニラなどを加えて作った軟らかいキャンディー; 多く家庭で作る》.
+(新英和大辞典第6版による)</p>
+<p>何を言っているかわからない：
+全員名前は6文字。名前の同じ文字（大文字小文字は同一視）を同じ数字に置き換えて6桁の数を作り、それが平方数になるようにする。</p>
+<details><summary>原文</summary>
+<p>28 Fudge</p>
+<p>There was a sensation recently at Pitts Academy when it was discovered
+that there had been a midnight raid on Chuckie Chunk's room and a
+large box of fudge, sent to him by his Aunt Polly, was stolen.</p>
+<p>No amount of threats could reveal the culprit, but certain boys, namely
+Beedle, DeVere, Farrer, Heeley, Lowell, Nanson, O'Toole and Strutt
+were unable to account for their whereabouts at the relevant time.</p>
+<p>An anonymous note was later found, and in heavily disguised writing
+it read:</p>
+<blockquote>
+<p>The other night, when all were fast asleep<br />
+Down the dimly lit hall, I saw a figure creep.<br />
+To tell on fellow pupil is not my game,<br />
+But, if you take the letters of his name,<br />
+And, with numbers, substitute for letters there,<br />
+He is the one that gives the largest square.</p>
+</blockquote>
+<p>Who dunnit?</p>
+</details>
+<details><summary>Original BASIC</summary>
+<p>The fourth and fifth lines of the poem tell us that this is a cryptarithm,
+in which numbers are substituted for letters. There are more than ten
+different letters in the names given, which indicates that each name should
+be treated separately (i.e. if an "E" represents the digit "4" in one name,
+it does not necessarily do so in another).</p>
+<p>The clue is in the names, as it will be seen that each name consists
+of three identical letters and three different letters - though with the iden-
+tical letters placed in a different position in each case. This means that
+we need to find eight six-digit numbers which are perfect squares, and
+which have three identical digits in the positions indicated by the letters
+found in each of the names. Also the remaining three digits are to be
+different. Where there is more than one possibility to a name, we need
+to find the largest that can be formed under the conditions stated. The
+largest of the numbers will reveal the culprit.</p>
+<p>In the program that follows, we let N * N equal the square. To get
+a square of six digits, N must be between 999 and 317 (we take them
+in reverse order as we need to find the largest). This is entered into a
+string, N$, and checked in Lines 30-35 to see if the matching digits are
+equal to each other, in Lines 40-46 to see that the remaining three digits
+are different, and in Lines 50-56 to see that these three digits are dif-
+ferent from each other.</p>
+<p>Each name is taken separately - in the example below, Lines 30 through
+56 are set to test the name, Beedle. For the other names, alter the string
+locations in Lines 30-56 to suit each case.</p>
+<p>詩の4行目と5行目は、これは暗号算術（クリプトアリズム）であり、
+数字が文字に置き換えられていることを示しています。
+与えられた名前には10種類以上の異なる文字が含まれているため、
+各名前は別々に扱う必要があります
+（つまり、ある名前で「E」が数字の「4」を表していても、別の名前では必ずしもそうとは限りません）。</p>
+<p>手がかりは名前にあり、各名前は3つの同じ文字と3つの異なる文字で構成されていることがわかります。
+ただし、同じ文字はそれぞれ異なる位置に配置されています。
+これは、3つの同じ数字が名前ごとに示された位置にある8つの6桁の完全平方数を見つける必要があることを意味します。
+また、残りの3つの数字は異なるものでなければなりません。
+名前に複数の可能性がある場合は、条件を満たす中で最大の数を見つける必要があります。最大の数が犯人を明らかにします。</p>
+<p>以下のプログラムでは、N * N が平方数となります。
+6桁の平方数を得るために、Nは999から317の間でなければなりません（最大の数を見つけるために逆順で処理します）。
+これを文字列 N$ に格納し、30～35行目で対応する数字が互いに等しいかをチェックし、
+40～46行目で残りの3つの数字が異なるかを確認し、50～56行目でこれら3つの数字が互いに異なるかを検証します。</p>
+<p>各名前は別々に扱います。以下の例では、30～56行目が名前「Beedle」をテストするように設定されています。
+他の名前については、30～56行目の文字列の位置をそれぞれのケースに合わせて変更してください。</p>
+<pre><code class="language-basic">10 FOR N = 999 TO 317 STEP -1
+20 N$ = MID$(STR$(N*N),2)
+30 IF (MID$(N$,2,1) &lt;&gt; MID$(N$,3,1)) THEN 100
+35 IF (MID$(N$,2,1) &lt;&gt; MID$(N$,6,1)) THEN 100
+40 IF (MID$(N$,2,1) = MID$(N$,1,1)) THEN 100
+43 IF (MID$(N$,2,1) = MID$(N$,4,1)) THEN 100
+46 IF (MID$(N$,2,1) = MID$(N$,5,1)) THEN 100
+50 IF (MID$(N$,4,1) = MID$(N$,1,1)) THEN 100
+53 IF (MID$(N$,1,1) = MID$(N$,5,1)) THEN 100
+56 IF (MID$(N$,4,1) = MID$(N$,5,1)) THEN 100
+60 PRINT N, N*N
+70 END
+100 NEXT
+</code></pre>
+<p>いやぁ～、名前とのマッチをどう処理するのかと思えば手書きかぁ。</p>
+</details>
+<details><summary>答え</summary>
+<p>各ケースにおける最大可能な平方数は：</p>
+<pre><code>Beedle  = 944784 = 972^2
+DeVere  = 190969 = 437^2
+Farrer  = 824464 = 908^2
+Heeley  = 900601 = 949^2
+Lowell  = 438244 = 662^2
+Nanson  = 151321 = 389^2
+O'Toole = 565504 = 752^2
+Strutt  = 902500 = 950^2
+</code></pre>
+<p>これらの中で最大のものは944,784で、Beedleがやり遂げました！</p>
+</details>
+<details><summary>Joe's BASIC</summary>
+<p>6文字の容疑者の名前と、それぞれの平方数を <code>STR$()</code> した6桁の数字列について、
+前から調べて、初出の文字には新たな番号を、既出の文字には割り当て済みの番号を付けて正規化する。
+例えば "BEEDLE" は 1,2,2,3,4,2 となる。
+この数字列を、5進数としてエンコードして一つの数値にして扱う。</p>
+<p>文字列 <code>X$</code> に対してこのコード化を行い <code>R</code> に返すサブルーチンを用意する。
+6桁なので最大で6までの数が現れるが、4より多い番号を割り当てるような平方数は候補に入らない。
+そのようなときは -1 を返す。</p>
+<p><code>F()</code> は番号の割り当てられた文字のアスキーコードをキーとして、割り当てられた番号を持つ。
+毎回全域を初期化すると辛いので、汚した場所だけ拭き取って終わるようにする。</p>
+<pre><code class="language-basic">115 DIM F(90)
+
+REM X$ を正規化して R に5進数で返す
+
+800 XP = 1 : R = 0
+810 FOR XI = 0 TO 5
+820 XC = ASC(MID$(X$,XI + 1,1))
+830 IF F(XC) &lt;&gt; 0 THEN R = R * 5 + F(XC) : GOTO 870
+840 F(XC) = XP
+850 R = R * 5 + XP
+860 XP = XP + 1
+870 NEXT
+880 FOR XI = 1 TO 6
+890 XC = ASC(MID$(X$,XI,1))
+900 F(XC) = 0
+910 NEXT
+920 IF XP &gt; 5 THEN R = -1
+930 RETURN
+</code></pre>
+<p>容疑者の名前8人分を <code>DATA</code> 文で取り込み、上のサブルーチンでコード化しておく。
+また、答えが求まったら立てるフラグも作る。</p>
+<pre><code class="language-basic">REM A():8名の答えを入れる N$():8名の名前 F():サブルーチンで使用
+
+110 DIM A(8), N$(8)
+
+REM 残りの容疑者
+
+120 REST = 8
+
+REM それぞれの名前の正規化コード
+
+130 DIM P(8)
+
+140 FOR P = 1 TO 8
+150 READ X$ : N$(P) = X$
+160 GOSUB 800
+170 P(P) = R
+180 NEXT P
+
+1000 DATA "BEEDLE","DEVERE","FARRER","HEELEY"
+1010 DATA "LOWELL","NANSON","OTOOLE","STRUTT"
+</code></pre>
+<p>N を 999 からカウントダウンし、平方の文字列をコード化し、容疑者のコードで一致するものがあるか探す。
+確定済みの人は調べない。
+新たに確定した人数を C で数え、0のときは黙って次に進む。
+そうでないときは結果を表示する。
+未確定の残り人数 REST が0になれば全員計算済みなので終わりにする。</p>
+<pre><code class="language-basic">REM Nをカウントダウンして調べる
+
+190 FOR N = 999 TO 317 STEP -1
+200 PRINT N;CHR$(13)+CHR$(145);
+210 X$ = MID$(STR$(N * N),2)
+220 GOSUB 800 : IF R &lt; 0 THEN 350
+
+230 C = 0
+240 FOR P = 1 TO 8
+250 IF A(P) &gt; 0 THEN 290
+280 IF R = P(P) THEN PRINT N$(P), : C = C + 1 : A(P) = N
+290 NEXT P
+
+300 IF C = 0 THEN 350
+310 PRINT
+320 PRINT N, N * N
+330 REST = REST - C
+340 IF REST = 0 THEN 360
+350 NEXT N
+</code></pre>
+<p>前後に時間計測部を足して完成。</p>
+<pre><code class="language-basic">100 T0 = TI
+
+REM 完了
+
+360 PRINT TI - T0;"TICK"
+370 END
+</code></pre>
+<p>12509tickで全員分の最大値を計算できた。</p>
+</details>
+<details><summary>Joe's Haskell</summary>
+<p>6桁の平方数全てについて、大きい方から順に調べる。<br />
+名前リストのうち、マッチするものを抜き出し、何か見つかった最初の数と、そのマッチする名前が答え。<br />
+マッチは、どちら向きについても一意であることを調べる。</p>
+<pre><code class="language-haskell">import Data.List
+
+names = [ "beedle", "devere", "farrer", "heeley"
+        , "lowell", "nanson", "otoole", "strutt"]
+
+solve =
+  [ (i, ns)
+  | let ub = floor $ sqrt 999999 :: Int
+  , i &lt;- takeWhile ((100000 &lt;=) . (^ 2)) [ub, pred ub ..]
+  , let ns = filter (match $ show $ i * i) names
+  , not $ null ns
+  ]
+
+match :: String -&gt; String -&gt; Bool
+match xs ys = all p $ tails $ zip xs ys
+  where
+    p [] = True
+    p ((x,y):xys) = and [w == y | (z,w) &lt;- xys, z == x] &amp;&amp;
+                    and [z == x | (z,w) &lt;- xys, w == y]
+</code></pre>
+<pre><code>ghci&gt; head solve
+(972,["beedle"])
+(0.01 secs)
+ghci&gt; 972 * 972
+944784
+</code></pre>
+<p><code>solve</code> の内容を調べると、各自の最大は以下になるとわかる：</p>
+<pre><code>[(972,["beedle"])
+,(950,["strutt"])
+,(949,["heeley"])
+,(908,["farrer"])
+,(752,["otoole"])
+,(662,["lowell"])
+,(437,["devere"])
+,(389,["nanson"])]
+</code></pre>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="27.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="29.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="27.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="29.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr.min.js"></script>
+        <script src="mark.min.js"></script>
+        <script src="searcher.js"></script>
+
+        <script src="clipboard.min.js"></script>
+        <script src="highlight.js"></script>
+        <script src="book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

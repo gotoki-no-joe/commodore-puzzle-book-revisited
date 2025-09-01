@@ -1,0 +1,510 @@
+<!DOCTYPE HTML>
+<html lang="ja" class="light" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>奇妙なゲーム</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon.svg">
+        <link rel="shortcut icon" href="favicon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/chrome.css">
+        <link rel="stylesheet" href="css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="highlight.css">
+        <link rel="stylesheet" href="tomorrow-night.css">
+        <link rel="stylesheet" href="ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "navy" : "light";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('light')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded "><a href="index.html"><strong aria-hidden="true">1.</strong> はじめに</a><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="prefaceJ.html"><strong aria-hidden="true">1.1.</strong> Preface</a></li></ol></li><li class="chapter-item expanded "><div><strong aria-hidden="true">2.</strong> 問題</div><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="01.html"><strong aria-hidden="true">2.1.</strong> 賛美歌の番号</a></li><li class="chapter-item "><a href="02.html"><strong aria-hidden="true">2.2.</strong> 追加の宿題</a></li><li class="chapter-item "><a href="03.html"><strong aria-hidden="true">2.3.</strong> クロススージパズル1</a></li><li class="chapter-item "><a href="04.html"><strong aria-hidden="true">2.4.</strong> 電話番号</a></li><li class="chapter-item "><a href="05.html"><strong aria-hidden="true">2.5.</strong> 最大容量</a></li><li class="chapter-item "><a href="06.html"><strong aria-hidden="true">2.6.</strong> ギルバート家とサリバン家</a></li><li class="chapter-item "><a href="07.html"><strong aria-hidden="true">2.7.</strong> 切手</a></li><li class="chapter-item "><a href="08.html"><strong aria-hidden="true">2.8.</strong> 完全な平方数</a></li><li class="chapter-item "><a href="09.html"><strong aria-hidden="true">2.9.</strong> ダンスチケット</a></li><li class="chapter-item "><a href="10.html"><strong aria-hidden="true">2.10.</strong> アステカの立方体</a></li><li class="chapter-item "><a href="11.html"><strong aria-hidden="true">2.11.</strong> サラの番号</a></li><li class="chapter-item "><a href="12.html"><strong aria-hidden="true">2.12.</strong> 百科事典</a></li><li class="chapter-item "><a href="13.html"><strong aria-hidden="true">2.13.</strong> ジムとジョー</a></li><li class="chapter-item "><a href="14.html"><strong aria-hidden="true">2.14.</strong> お釣りの計算</a></li><li class="chapter-item "><a href="15.html"><strong aria-hidden="true">2.15.</strong> 素数のコレクション</a></li><li class="chapter-item "><a href="16.html"><strong aria-hidden="true">2.16.</strong> ラッキーセブン</a></li><li class="chapter-item "><a href="17.html"><strong aria-hidden="true">2.17.</strong> テーブル</a></li><li class="chapter-item "><a href="18.html"><strong aria-hidden="true">2.18.</strong> 教授の鉄道切符</a></li><li class="chapter-item "><a href="19.html"><strong aria-hidden="true">2.19.</strong> 旗を掲げよう！</a></li><li class="chapter-item "><a href="20.html"><strong aria-hidden="true">2.20.</strong> ディゲットとトロウェル</a></li><li class="chapter-item "><a href="21.html"><strong aria-hidden="true">2.21.</strong> 数字遊び</a></li><li class="chapter-item "><a href="22.html"><strong aria-hidden="true">2.22.</strong> ジョーンズ家に追いつけ追い越せ</a></li><li class="chapter-item "><a href="23.html"><strong aria-hidden="true">2.23.</strong> 貯金箱</a></li><li class="chapter-item "><a href="24.html"><strong aria-hidden="true">2.24.</strong> 完全数</a></li><li class="chapter-item "><a href="25.html"><strong aria-hidden="true">2.25.</strong> シェヘラザードの物語</a></li><li class="chapter-item "><a href="26.html"><strong aria-hidden="true">2.26.</strong> メモリアルデーピクニック</a></li><li class="chapter-item "><a href="27.html"><strong aria-hidden="true">2.27.</strong> ロサンゼルスのヘックス教授</a></li><li class="chapter-item "><a href="28.html"><strong aria-hidden="true">2.28.</strong> ファッジ</a></li><li class="chapter-item "><a href="29.html"><strong aria-hidden="true">2.29.</strong> クロススージパズル 2</a></li><li class="chapter-item "><a href="30.html"><strong aria-hidden="true">2.30.</strong> 周回の旅</a></li><li class="chapter-item "><a href="31.html"><strong aria-hidden="true">2.31.</strong> ジェイミーと彼の電卓</a></li><li class="chapter-item "><a href="32.html"><strong aria-hidden="true">2.32.</strong> 給与</a></li><li class="chapter-item "><a href="33.html"><strong aria-hidden="true">2.33.</strong> スパイの限界</a></li><li class="chapter-item expanded "><a href="34.html" class="active"><strong aria-hidden="true">2.34.</strong> 奇妙なゲーム</a></li><li class="chapter-item "><a href="35.html"><strong aria-hidden="true">2.35.</strong> もっと切手</a></li><li class="chapter-item "><a href="36.html"><strong aria-hidden="true">2.36.</strong> ビー玉</a></li><li class="chapter-item "><a href="37.html"><strong aria-hidden="true">2.37.</strong> インチの平方</a></li><li class="chapter-item "><a href="38.html"><strong aria-hidden="true">2.38.</strong> みつばちの飛行</a></li><li class="chapter-item "><a href="39.html"><strong aria-hidden="true">2.39.</strong> またもや発見</a></li><li class="chapter-item "><a href="40.html"><strong aria-hidden="true">2.40.</strong> ヘックス夫人の買い物</a></li><li class="chapter-item "><a href="41.html"><strong aria-hidden="true">2.41.</strong> 猿とココナッツ</a></li><li class="chapter-item "><a href="42.html"><strong aria-hidden="true">2.42.</strong> 二つの家族</a></li><li class="chapter-item "><a href="43.html"><strong aria-hidden="true">2.43.</strong> 友愛数</a></li><li class="chapter-item "><a href="44.html"><strong aria-hidden="true">2.44.</strong> ヘックス夫妻のイギリス旅行</a></li><li class="chapter-item "><a href="45.html"><strong aria-hidden="true">2.45.</strong> 鉛の兵隊</a></li><li class="chapter-item "><a href="46.html"><strong aria-hidden="true">2.46.</strong> コンピュータ</a></li><li class="chapter-item "><a href="47.html"><strong aria-hidden="true">2.47.</strong> チャック・ア・ラック</a></li><li class="chapter-item "><a href="48.html"><strong aria-hidden="true">2.48.</strong> もっとビー玉</a></li><li class="chapter-item "><a href="49.html"><strong aria-hidden="true">2.49.</strong> 砲弾の山積み</a></li><li class="chapter-item "><a href="50.html"><strong aria-hidden="true">2.50.</strong> ファーマー・ワトキンスと悪魔</a></li></ol></li><li class="chapter-item expanded "><div><strong aria-hidden="true">3.</strong> プログラミングのコツ</div><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="variable.html"><strong aria-hidden="true">3.1.</strong> 変数</a></li><li class="chapter-item "><a href="angle.html"><strong aria-hidden="true">3.2.</strong> 角度</a></li><li class="chapter-item "><a href="string.html"><strong aria-hidden="true">3.3.</strong> 文字列</a></li><li class="chapter-item "><a href="accuracy.html"><strong aria-hidden="true">3.4.</strong> 精度</a></li><li class="chapter-item "><a href="runtime.html"><strong aria-hidden="true">3.5.</strong> 実行時間</a></li><li class="chapter-item "><a href="emulator.html"><strong aria-hidden="true">3.6.</strong> 補足</a></li></ol></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title"></h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="34-奇妙なゲーム"><a class="header" href="#34-奇妙なゲーム">34 奇妙なゲーム</a></h1>
+<p>このゲームには、標準のチェスボード、2つのサイコロ、そしてカウンターやマーカーが必要です。</p>
+<p>まず最初に、2つのサイコロを振り、その出た目を記録します。
+これはゲームのための振りで、サイコロは再度振り直しません。
+次に、チェスボードの左下から始め、このマスを「1」として、
+最初のサイコロの目の数だけボードの最下行を左から右へ数えます。
+ボタンやコインをマーカーとして使いましょう。
+最初の目の数に達したら、そのマスにカウンターを置き、
+今度はもう一方のサイコロの目の数だけ数えます。再び、着地したマスにカウンターを置きます。
+もし行の端に達したら、次の行に移り、今度は右から左へと数え続けます。</p>
+<p>その後も、ボードの上へ向かって、最初のサイコロの目の数、次に2つ目のサイコロの目の数を交互に数え続けます。
+例えば、最初のサイコロが5で、2つ目が3なら、数え方は5、3、5、3、5、3、5、…と続きます。
+着地するたびにカウンターを置き、着地したマスの跡を残していきます。</p>
+<p><img src="./34checker.png" alt="図" /></p>
+<p>さて、左上のマスに到達したら、<strong>数える順序を中断せずに</strong>、ボードの左側の列を<strong>下方向に</strong>進み、
+その後はボードの上下を行き来しながら、最終的に右上のマスに到達（または通過）します。
+ただし、この2回目の（上下の）段階では、着地した空いているマスには引き続きカウンターを置きますが、
+すでにカウンターが置かれているマスに着地した場合は、
+そのカウンターを<strong>ボードから取り除かなければなりません</strong>（つまり、そのマスは再び空きマスになります）。</p>
+<p>ボード上に残っているカウンターの合計数が、その特定のサイコロの投げに対するスコアを表します。</p>
+<p>これがこの奇妙なゲームの遊び方です。</p>
+<p>どのサイコロの投げが最も低いスコアになりますか？</p>
+<p>どのサイコロの投げが最も高いスコアになりますか？</p>
+<p>どの2つの投げが、ほぼ完璧な「拡大された」チェッカーパターンを形成する同一の最終的なカウンター配置を生み出しますか？</p>
+<details><summary>原文</summary>
+<p>34 An Odd Game</p>
+<p>For this game you will need a standard chessboard, two dice and a
+supply of counters or markers.</p>
+<p>First of all, throw the two dice and note the numbers. This represents
+the throw for the game and the dice are not re-thrown. Now, starting
+at the bottom left of the chessboard, and counting this square as "one,"
+count off the number shown by the first die, moving across the bottom
+row of the board, from left to right. Use a button or coin as a marker.
+When the first number thrown is reached, place a counter on this square,
+and continue counting, only this time using the number on the other
+die. Once again place a counter to mark the square on which you land.
+If you reach the end of the row, then move up on to the second line
+and continue-this time moving from right to left.</p>
+<p>You then continue up the board by counting again the number of
+the first die, then the second - always alternating the two numbers. For
+example, if there was a 5 on the first die and a 3 on the second, the
+count would run 5,3,5,3,5,3,5, ... and so on. Each time that you land
+remember to put down a counter so you will leave a trail of counters
+showing the squares on which you have landed.</p>
+<p>(fig)</p>
+<p>Now, when you arrive at the top left-hand square, <em>without interrupting
+the sequence of counting,</em> you turn and continue <em>down</em> the left-hand
+column of the board and you proceed by going up and down the board
+until you fInally reach (or pass over) the top right-hand square. However,
+on this second (up and down) stage, although you continue to place
+counters on the vacant squares where you land, if you land on a square
+that already has a counter on it, you must <em>remove that counter from
+the board</em> (i.e. that square now remains vacant).</p>
+<p>The total number of counters remaining on the board represents the
+score for that particular throw of dice.</p>
+<p>That, then is how to play this odd game.</p>
+<p>Which dice throw results in the lowest score?</p>
+<p>Which dice throw results in the highest score?</p>
+<p>Which two throws produce an identical final arrangement of counters
+that form an almost perfect "enlarged" checkered pattern?</p>
+</details>
+<details><summary>Original BASIC</summary>
+<p>The first two questions can be answered with one continuous program
+that lists the scores obtained for each of the 36 possible throws
+using two dice. However, to find the answer to the third question, it
+is necessary to "play the game." The program draws the board, requests
+the dice throws to be entered, and proceeds to play the game by placing
+and removing "counters."</p>
+<p>In the diagram below, each square on the board is defined by its unique
+line/column number. The sequence in which the squares are traversed
+is entered in the strings B$-E$, which are "added" to give A$. Thus,
+if we keep a tally of the cumulative dice score played (T) then our exact
+location can be found by the lines:</p>
+<p><img src="./34numbered.png" alt="table" /></p>
+<pre><code class="language-basic">300 L = VAL(MID$(A$,2*T-1,1))
+310 C = VAL(MID$(A$,2*T,1))
+</code></pre>
+<p>The A array is used to keep tally on the squares visited (by making
+them non-zero), so that they can be checked during the second stage
+of the game to determine whether to place or remove a counter at that
+square.</p>
+<p>The program works as follows:</p>
+<ul>
+<li>Lines 10 - 18<br />
+create the string A$ that holds the order in which the squares
+are played. In the program, A$ is built from four substrings.
+These are defmed by the path that play takes on the numbered
+chessboard. As a check, the command PRINT LEN(A$)
+should produce a result of 254.</li>
+<li>Lines 20- 59<br />
+dimension A(N) and give each location a value of 9.</li>
+<li>Lines 60 - 89<br />
+draw the border of the board.</li>
+<li>Lines 90-119<br />
+input die throws.</li>
+<li>Lines 169-229<br />
+sum to T the two dice scores alternately.</li>
+<li>Lines 300-339<br />
+are a subroutine that extract the line/column location from
+AS. It then checks to see if it is vacant (= 0) when it prints
+a counter and adds 1 to the score (S). If A(L * 19 + C) is
+non-zero (i.e. has a counter already on it), it removes the
+counter by printing a space, and decreases the score by 1.</li>
+</ul>
+<p>Printing is handled in SUB 700 with the help of F, a toggle.</p>
+<p>Note that in order to play again you respond "Y" to the prompt.</p>
+<p>最初の2つの質問は、2つのサイコロを使った36通りの投げ方それぞれの
+得点をリストアップする1つの連続したプログラムで答えられます。
+しかし、3つ目の質問の答えを見つけるには、「ゲームをプレイする」必要があります。
+プログラムはボードを描画し、サイコロの投げ方の入力を求め、
+「カウンター」を置いたり取り除いたりしながらゲームを進めます。</p>
+<p>下の図では、ボード上の各マスは固有の行番号と列番号で定義されています。
+マスを通過する順序は文字列 <code>B$</code>～<code>E$</code> に入力され、これらが「加算」されて <code>A$</code> となります。
+したがって、累積サイコロ得点 (T) を記録しておけば、次の行で正確な位置を見つけることができます。</p>
+<pre><code class="language-basic">300 L = VAL(MID$(A$,2*T-1,1))
+310 C = VAL(MID$(A$,2*T,1))
+</code></pre>
+<p>配列Aは訪れたマスを記録するために使われ（非ゼロにすることで）、
+ゲームの第2段階でそのマスにカウンターを置くか取り除くかを判断するためにチェックされます。</p>
+<p>プログラムの動作は以下の通りです：</p>
+<ul>
+<li>10～18行目
+マスがプレイされる順序を保持する文字列 <code>A$</code> を作成します。
+プログラムではA$は4つの部分文字列から構成されます。
+これらは番号付きチェスボード上のプレイ経路で定義されています。
+確認のため、PRINT LEN(A$)コマンドは254を返すはずです。</li>
+<li>20～59行目<br />
+配列A(N)を定義し、各位置に値9を割り当てます。</li>
+<li>60～89行目<br />
+ボードの枠を描画します。</li>
+<li>90～119行目<br />
+サイコロの投げ方を入力します。</li>
+<li>169～229行目<br />
+2つのサイコロの得点を交互に合計してTに加えます。</li>
+<li>300～339行目<br />
+A$から行番号と列番号を抽出するサブルーチンです。
+空きマス(= 0) ならカウンターを表示し、得点 (S) に1を加えます。
+A(L * 19 + C)が非ゼロ（すでにカウンターがある）なら、
+スペースを表示してカウンターを取り除き、得点を1減らします。</li>
+</ul>
+<p>表示はSUB 700でFというトグルを使って処理されます。</p>
+<p>再度プレイするには、プロンプトに対して「Y」と答えてください。</p>
+<pre><code class="language-basic">10 B$ = "8182838485868788787776757473727161626364656667685857565554535251"
+12 C$ = "4142434445464748383736353433323121222324252627281817161514131211"
+14 D$ =   "21314151617181827262524232221213233343536373838474645444342414"
+16 E$ = "1525354555657585867666564636261617273747576777878878685848382818"
+18 A$ = B$ + C$ + D$ + E$
+20 DIM A(88)
+30 FOR N = 11 TO 88
+40 A(N) = 0
+50 NEXT
+60 PRINT "{clear}"
+65 FOR I = 1 TO 8
+70 PRINT " {rvon}        " (8 spaces follow {rvon})
+80 NEXT
+85 PRINT
+90 INPUT "ENTER 1ST DICE VALUE"; R
+110 INPUT "ENTER 2ND DICE VALUE"; B
+140 T = 0
+150 S = 0
+160 T = T + R
+170 IF (T &gt; 127) THEN 1000
+180 GOSUB 300
+190 T = T + B
+200 IF (T&gt; 127) THEN 1000
+210 GOSUB 300
+220 GO TO 160
+300 L = VAL(MID$(A$,2*T-1,1))
+310 C = VAL(MID$(A$,2*T,1))
+320 IF (A(L*10+C) = 0) THEN F = 0 : S = S + 1 : A(L * 10 + C) = 1 : GOSUB 700 : RETURN
+330 S = S - 1 : F = 1 : GOSUB 700 : RETURN
+700 PRINT "{home}";
+710 FOR I = 1 TO L
+720 PRINT
+730 NEXT
+740 IF (F = 0) THEN PRINT SPC(C) CHR$(209) : RETURN
+750 PRINT SPC(C) "{rvon} "
+760 RETURN
+1000 PRINT "{home}"; : FOR I = 1 TO 15 : PRINT : NEXT : PRINT "SCORE:" S
+1010 INPUT "AGAIN";N$
+1020 IF (N$ = "Y") THEN 30
+</code></pre>
+<p><code>DATA</code>文とかあるのに、どうしてこう文字列が好きなのかなぁ。
+そもそも、計算で生成する方が間違いないと思うな。</p>
+</details>
+<details><summary>答え</summary>
+<p>2と4の出目ではスコアは0になります。2と3の出目ではスコアは37です。
+1と3、および3と1の出目はどちらも同じ拡大チェス盤模様を生成します。
+（その他の興味深い模様は、1と5、2と1、2と5、および両方4の出目で生成されます。）</p>
+</details>
+<details><summary>Joe's Haskell</summary>
+<p>(行番号, 列番号) でマスを指すこととして、<code>(8,1)</code> を先頭として、1周めと2周めの辿るマスの列を完全に生成する。</p>
+<pre><code class="language-haskell">import Data.Bool
+
+fwd = [1 .. 8] :: [Int]
+bak = [8, 7 .. 1]
+
+cs =   [(a,b) | a &lt;- bak, b &lt;- bool bak fwd $ even a] ++
+  tail [(a,b) | b &lt;- fwd, a &lt;- bool bak fwd $ odd b]
+</code></pre>
+<p>ダイスの目を引数として、最終的な盤面を配列として構成する。</p>
+<pre><code class="language-haskell">import Data.Array
+
+buildArray a b = accumArray (/=) False ((1,1),(8,8)) $ loop a b cs
+  where
+    loop x y abs =
+      case drop (pred x) abs of
+        [] -&gt; []
+        ab:abs1 -&gt; (ab, True) : loop y x abs1
+</code></pre>
+<p>全ての場合について配列を作り、<code>#</code> の個数を数えて最大と最小を探す</p>
+<pre><code class="language-haskell">q1q2 = (minC, maxC, [cab | cab@(c,_) &lt;- cabs, c == minC || c == maxC])
+  where
+    cabs = [(length $ filter id $ elems $ buildArray a b, (a,b)) | a &lt;- [1 .. 6], b &lt;- [1 .. 6]]
+    minC = minimum $ map fst cabs
+    maxC = maximum $ map fst cabs
+</code></pre>
+<pre><code>ghci&gt; q1q2
+(0,37,[(37,(2,3)),(0,(2,4))])
+</code></pre>
+<p>全ての場合について表示して眺める</p>
+<pre><code class="language-haskell">disp arr = putStrLn $ unlines $ chunksOf 8 $ map (bool '.' '#') $ elems arr
+
+q3 =
+  forM_ [1 .. 6] (\a -&gt;
+    forM_ [1 .. 6] (\b -&gt; do
+      print (a,b)
+      disp $ buildArray a b
+      ))
+</code></pre>
+<pre><code>(2,3)
+...##.#.
+##.####.
+..##..##
+#.###.##
+###.#..#
+#.#..###
+##...##.
+..#.#.##
+
+(2,4)
+........
+........
+........
+........
+........
+........
+........
+........
+
+(1,3)
+#.##..##
+..##..##
+##..##..
+##..##..
+..##..##
+..##..##
+##..##..
+##..##..
+
+(3,1)
+#.##..##
+..##..##
+##..##..
+##..##..
+..##..##
+..##..##
+##..##..
+##..##..
+
+(4,4)
+#.#...#.
+...#...#
+#...#...
+.#...#..
+..#...#.
+...#...#
+#...#...
+.#...#..
+</code></pre>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="33.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="35.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="33.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="35.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr.min.js"></script>
+        <script src="mark.min.js"></script>
+        <script src="searcher.js"></script>
+
+        <script src="clipboard.min.js"></script>
+        <script src="highlight.js"></script>
+        <script src="book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

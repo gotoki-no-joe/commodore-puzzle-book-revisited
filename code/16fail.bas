@@ -1,0 +1,43 @@
+100 T0 = TI
+101 DIM F%(9999)
+102 FOR I = 1001 TO 9999 STEP 7 : F%(I) = 1 : NEXT
+110 Y = 0
+120 FOR A = 1 TO 6
+130 FOR B = A + 1 TO 7
+140 FOR C = B + 1 TO 8
+150 FOR D = C + 1 TO 9
+160 PRINT A*1000+B*100+C*10+D;"{return}{up}";
+170 A1 = A*10 : A2 = A1 * 10 : A3 = A2 * 10
+171 B1 = B*10 : B2 = B1 * 10 : B3 = B2 * 10
+172 C1 = C*10 : C2 = C1 * 10 : C3 = C2 * 10
+173 D1 = D*10 : D2 = D1 * 10 : D3 = D2 * 10
+180 X = A3 + B2 + C1 + D : IF F%(X) THEN 230
+181 X = A3 + B2 + D1 + C : IF F%(X) THEN 230
+182 X = A3 + C2 + B1 + D : IF F%(X) THEN 230
+183 X = A3 + C2 + D1 + B : IF F%(X) THEN 230
+184 X = A3 + D2 + B1 + C : IF F%(X) THEN 230
+185 X = A3 + D2 + C1 + B : IF F%(X) THEN 230
+190 X = B3 + A2 + C1 + D : IF F%(X) THEN 230
+191 X = B3 + A2 + D1 + C : IF F%(X) THEN 230
+192 X = B3 + C2 + A1 + D : IF F%(X) THEN 230
+193 X = B3 + C2 + D1 + A : IF F%(X) THEN 230
+194 X = B3 + D2 + A1 + C : IF F%(X) THEN 230
+195 X = B3 + D2 + C1 + A : IF F%(X) THEN 230
+200 X = C3 + A2 + B1 + D : IF F%(X) THEN 230
+201 X = C3 + A2 + D1 + B : IF F%(X) THEN 230
+202 X = C3 + B2 + A1 + D : IF F%(X) THEN 230
+203 X = C3 + B2 + D1 + A : IF F%(X) THEN 230
+204 X = C3 + D2 + A1 + B : IF F%(X) THEN 230
+205 X = C3 + D2 + B1 + A : IF F%(X) THEN 230
+210 X = D3 + A2 + B1 + C : IF F%(X) THEN 230
+211 X = D3 + A2 + C1 + B : IF F%(X) THEN 230
+212 X = D3 + B2 + A1 + C : IF F%(X) THEN 230
+213 X = D3 + B2 + C1 + A : IF F%(X) THEN 230
+214 X = D3 + C2 + A1 + B : IF F%(X) THEN 230
+215 X = D3 + C2 + B1 + A : IF F%(X) THEN 230
+220 PRINT : GOTO 240
+230 Y = Y + 1
+240 NEXT : NEXT : NEXT : NEXT
+250 PRINT "NUMBER OF SUCCESSFUL DRAWS:"Y
+900 REM 2172tickに劣化した。
+999 PRINT TI - T0;"TICKS"

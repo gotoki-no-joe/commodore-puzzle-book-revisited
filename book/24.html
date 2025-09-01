@@ -1,0 +1,333 @@
+<!DOCTYPE HTML>
+<html lang="ja" class="light" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>完全数</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon.svg">
+        <link rel="shortcut icon" href="favicon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/chrome.css">
+        <link rel="stylesheet" href="css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="highlight.css">
+        <link rel="stylesheet" href="tomorrow-night.css">
+        <link rel="stylesheet" href="ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "navy" : "light";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('light')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded "><a href="index.html"><strong aria-hidden="true">1.</strong> はじめに</a><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="prefaceJ.html"><strong aria-hidden="true">1.1.</strong> Preface</a></li></ol></li><li class="chapter-item expanded "><div><strong aria-hidden="true">2.</strong> 問題</div><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="01.html"><strong aria-hidden="true">2.1.</strong> 賛美歌の番号</a></li><li class="chapter-item "><a href="02.html"><strong aria-hidden="true">2.2.</strong> 追加の宿題</a></li><li class="chapter-item "><a href="03.html"><strong aria-hidden="true">2.3.</strong> クロススージパズル1</a></li><li class="chapter-item "><a href="04.html"><strong aria-hidden="true">2.4.</strong> 電話番号</a></li><li class="chapter-item "><a href="05.html"><strong aria-hidden="true">2.5.</strong> 最大容量</a></li><li class="chapter-item "><a href="06.html"><strong aria-hidden="true">2.6.</strong> ギルバート家とサリバン家</a></li><li class="chapter-item "><a href="07.html"><strong aria-hidden="true">2.7.</strong> 切手</a></li><li class="chapter-item "><a href="08.html"><strong aria-hidden="true">2.8.</strong> 完全な平方数</a></li><li class="chapter-item "><a href="09.html"><strong aria-hidden="true">2.9.</strong> ダンスチケット</a></li><li class="chapter-item "><a href="10.html"><strong aria-hidden="true">2.10.</strong> アステカの立方体</a></li><li class="chapter-item "><a href="11.html"><strong aria-hidden="true">2.11.</strong> サラの番号</a></li><li class="chapter-item "><a href="12.html"><strong aria-hidden="true">2.12.</strong> 百科事典</a></li><li class="chapter-item "><a href="13.html"><strong aria-hidden="true">2.13.</strong> ジムとジョー</a></li><li class="chapter-item "><a href="14.html"><strong aria-hidden="true">2.14.</strong> お釣りの計算</a></li><li class="chapter-item "><a href="15.html"><strong aria-hidden="true">2.15.</strong> 素数のコレクション</a></li><li class="chapter-item "><a href="16.html"><strong aria-hidden="true">2.16.</strong> ラッキーセブン</a></li><li class="chapter-item "><a href="17.html"><strong aria-hidden="true">2.17.</strong> テーブル</a></li><li class="chapter-item "><a href="18.html"><strong aria-hidden="true">2.18.</strong> 教授の鉄道切符</a></li><li class="chapter-item "><a href="19.html"><strong aria-hidden="true">2.19.</strong> 旗を掲げよう！</a></li><li class="chapter-item "><a href="20.html"><strong aria-hidden="true">2.20.</strong> ディゲットとトロウェル</a></li><li class="chapter-item "><a href="21.html"><strong aria-hidden="true">2.21.</strong> 数字遊び</a></li><li class="chapter-item "><a href="22.html"><strong aria-hidden="true">2.22.</strong> ジョーンズ家に追いつけ追い越せ</a></li><li class="chapter-item "><a href="23.html"><strong aria-hidden="true">2.23.</strong> 貯金箱</a></li><li class="chapter-item expanded "><a href="24.html" class="active"><strong aria-hidden="true">2.24.</strong> 完全数</a></li><li class="chapter-item "><a href="25.html"><strong aria-hidden="true">2.25.</strong> シェヘラザードの物語</a></li><li class="chapter-item "><a href="26.html"><strong aria-hidden="true">2.26.</strong> メモリアルデーピクニック</a></li><li class="chapter-item "><a href="27.html"><strong aria-hidden="true">2.27.</strong> ロサンゼルスのヘックス教授</a></li><li class="chapter-item "><a href="28.html"><strong aria-hidden="true">2.28.</strong> ファッジ</a></li><li class="chapter-item "><a href="29.html"><strong aria-hidden="true">2.29.</strong> クロススージパズル 2</a></li><li class="chapter-item "><a href="30.html"><strong aria-hidden="true">2.30.</strong> 周回の旅</a></li><li class="chapter-item "><a href="31.html"><strong aria-hidden="true">2.31.</strong> ジェイミーと彼の電卓</a></li><li class="chapter-item "><a href="32.html"><strong aria-hidden="true">2.32.</strong> 給与</a></li><li class="chapter-item "><a href="33.html"><strong aria-hidden="true">2.33.</strong> スパイの限界</a></li><li class="chapter-item "><a href="34.html"><strong aria-hidden="true">2.34.</strong> 奇妙なゲーム</a></li><li class="chapter-item "><a href="35.html"><strong aria-hidden="true">2.35.</strong> もっと切手</a></li><li class="chapter-item "><a href="36.html"><strong aria-hidden="true">2.36.</strong> ビー玉</a></li><li class="chapter-item "><a href="37.html"><strong aria-hidden="true">2.37.</strong> インチの平方</a></li><li class="chapter-item "><a href="38.html"><strong aria-hidden="true">2.38.</strong> みつばちの飛行</a></li><li class="chapter-item "><a href="39.html"><strong aria-hidden="true">2.39.</strong> またもや発見</a></li><li class="chapter-item "><a href="40.html"><strong aria-hidden="true">2.40.</strong> ヘックス夫人の買い物</a></li><li class="chapter-item "><a href="41.html"><strong aria-hidden="true">2.41.</strong> 猿とココナッツ</a></li><li class="chapter-item "><a href="42.html"><strong aria-hidden="true">2.42.</strong> 二つの家族</a></li><li class="chapter-item "><a href="43.html"><strong aria-hidden="true">2.43.</strong> 友愛数</a></li><li class="chapter-item "><a href="44.html"><strong aria-hidden="true">2.44.</strong> ヘックス夫妻のイギリス旅行</a></li><li class="chapter-item "><a href="45.html"><strong aria-hidden="true">2.45.</strong> 鉛の兵隊</a></li><li class="chapter-item "><a href="46.html"><strong aria-hidden="true">2.46.</strong> コンピュータ</a></li><li class="chapter-item "><a href="47.html"><strong aria-hidden="true">2.47.</strong> チャック・ア・ラック</a></li><li class="chapter-item "><a href="48.html"><strong aria-hidden="true">2.48.</strong> もっとビー玉</a></li><li class="chapter-item "><a href="49.html"><strong aria-hidden="true">2.49.</strong> 砲弾の山積み</a></li><li class="chapter-item "><a href="50.html"><strong aria-hidden="true">2.50.</strong> ファーマー・ワトキンスと悪魔</a></li></ol></li><li class="chapter-item expanded "><div><strong aria-hidden="true">3.</strong> プログラミングのコツ</div><a class="toggle"><div>❱</div></a></li><li><ol class="section"><li class="chapter-item "><a href="variable.html"><strong aria-hidden="true">3.1.</strong> 変数</a></li><li class="chapter-item "><a href="angle.html"><strong aria-hidden="true">3.2.</strong> 角度</a></li><li class="chapter-item "><a href="string.html"><strong aria-hidden="true">3.3.</strong> 文字列</a></li><li class="chapter-item "><a href="accuracy.html"><strong aria-hidden="true">3.4.</strong> 精度</a></li><li class="chapter-item "><a href="runtime.html"><strong aria-hidden="true">3.5.</strong> 実行時間</a></li><li class="chapter-item "><a href="emulator.html"><strong aria-hidden="true">3.6.</strong> 補足</a></li></ol></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title"></h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="24-完全数"><a class="header" href="#24-完全数">24 完全数</a></h1>
+<p>若いジェイミーはまたポケット電卓を使って熱心に計算していました。</p>
+<p>「パパ、6という数の約数（自分自身を除く）を全部見つけると、1、2、3があるよ。
+これらの数字はすべて6を割り切れるんだ。それで、1、2、3を足すと、また6になるんだ。」</p>
+<p>「その通りだよ」とジェイミーの父親が答えました。
+「6は『完全数』と呼ばれているんだ。同じことを28でやってみなさい。」</p>
+<p>しばらくして、ジェイミーは言いました。
+「1、2、4、7、14が約数だから…そうだね、パパ、全部足すと28になる。
+だから28も完全数に違いない。ほかにもあるの？」</p>
+<p>「そうだね、ジェイミー。実は知られている『完全数』は20個ほどしかなくて、
+次に大きい完全数を新聞を読み終わる前に見つけられるか賭けよう。」</p>
+<p>ジェイミーは電卓で計算を続け、父親は邪魔されずに日曜の新聞を読み終えられるという幸せな気持ちで戻りました。</p>
+<p>次に大きい完全数はいくつでしょうか？</p>
+<details><summary>原文</summary>
+<p>24 Perlect Numbers</p>
+<p>Young Jamie had been busy working on his pocket calculator once again.</p>
+<p>"Look Dad, if 1 take the number 6 and find all its factors (except
+itself) 1 get 1, 2, and 3 - because all of those numbers will divide exactly
+into 6. Now, if 1 add 1, 2, and 3, 1 also get 6."</p>
+<p>"That's right," replied Jamie's father, "6 is what is known as a 'perfect'
+number. Try the same thing with 28."</p>
+<p>There was a pause, then Jamie said, "I get factors of 1, 2, 4, 7, and
+14, so that's ... yes, you're right, Dad-they add up to 28, so 28 must
+also be a perfect number. Are there any more?"</p>
+<p>"Well, Jamie, there are actually only 20 or so 'perfect' numbers known,
+and 1 bet you can't find the next highest perfect number before 1 finish
+reading the paper."</p>
+<p>Jamie resumed his task with his calculator, while his father returned
+to the Sunday papers with the happy thought that he would have time
+to finish them without interruption.</p>
+<p>What is the next highest perfect number?</p>
+</details>
+<details><summary>Original BASIC</summary>
+<p>A "perfect" number is one which is equal to the sum of its factors
+(including 1 but, of course, excluding itself).</p>
+<p>So, let N equal the number to be tested, find its factors, and keep
+a total. Don't forget to add the I! We are told the two smallest perfect
+numbers, 6 and 28, and we have to discover the next highest.</p>
+<p>Note that in finding the factors it is only necessary to divide the number
+(N) by all integers up to the square root of the number. This locates
+the lower factor and its complementary factor is found by simply dividing
+into N.</p>
+<p>「完全数」とは、その数の約数（1を含むが、もちろん自分自身は除く）の和に等しい数のことです。</p>
+<p>では、Nを調べたい数とし、その約数を見つけて合計を求めます。1を足すのを忘れないでください！最も小さい2つの完全数は6と28とされており、私たちは次に大きい完全数を見つけなければなりません。</p>
+<p>約数を見つける際には、その数の平方根までの整数で割り算すれば十分です。これにより小さい方の約数が見つかり、その補約数は単純にNを割ることで求められます。</p>
+<pre><code class="language-basic">10 N = 29
+20 L = INT(SQR(N) + 0.5)
+30 T = 1
+40 FOR M = 2 TO L
+50 IF (N/M = INT(N/M)) THEN T = T + M + N / M
+60 NEXT
+70 IF (T = N) THEN 100
+80 N = N + 1
+90 GOTO 20
+100 PRINT "THE NEXT PERFECT NUMBER IS" N
+</code></pre>
+<p>7467tickの間黙りこくった後 496 を発見。</p>
+</details>
+<details><summary>答え</summary>
+<p>次に大きい完全数は496で、その約数の和は：
+\[1 + 2 + 4 + 8 + 16 + 31 + 62 + 124 + 248 = 496\]
+（他の完全数には 8128 や 33,550,336 などがあります。）</p>
+</details>
+<details><summary>Joe's BASIC</summary>
+<p>1000以下に限定して全て探す。
+エラトステネスの篩と同じ要領で、添え字 <code>J</code> の数の約数 <code>I</code> を配列 <code>F(J)</code> に足し込んでいく。
+完成した配列を調べて、<code>F(I) = I + I</code> となる <code>I</code> は完全数である。</p>
+<p>ただし <code>I = 1</code> を全ての要素に足すのは無駄なので <code>I</code> は 2 から始め、
+条件式で <code>F(I) + 1 = I + I</code> と補償する。</p>
+<p>さらに、1倍の <code>F(I)</code> には <code>I</code> を足し込まず、<code>I + I</code> 以降から始めることで、
+条件式を <code>F(I) + 1 = I</code> にでき、また <code>I</code> を 1000 まで回す代わりに 500 で止めてよくなる。</p>
+<pre><code class="language-basic">100 T0 = TI
+110 DIM F(1000)
+120 FOR I = 2 TO 500 : PRINT I;"{return}{up}";
+130 J = I + I
+140 F(J) = F(J) + I
+150 J = J + I
+160 IF J &lt; 1000 THEN 140
+170 NEXT
+175 PRINT
+180 FOR I = 2 TO 1000
+190 IF F(I) + 1 = I THEN PRINT I "IS PERFECT NUMBER"
+200 NEXT
+210 PRINT TI - T0;"TICK"
+</code></pre>
+<p>6033tickで6,28,496を見つけ、次は1000を超えることも確定。
+Fに<code>%</code>付けたら減速した…</p>
+</details>
+<details><summary>Joe's Haskell</summary>
+<p>なるべく手間をかけずに。</p>
+<pre><code class="language-haskell">isPerfect n = n == 1 + sum [i | i &lt;- [2 .. pred n], mod n i == 0]
+
+perfects = filter isPerfect [2 ..]
+</code></pre>
+<pre><code>ghci&gt; take 3 perfects
+[6,28,496]
+(0.05 secs)
+</code></pre>
+<p>より高性能な約数列挙を使うと次も求められる。</p>
+<pre><code>ghci&gt; take 4 perfects
+[6,28,496,8128]
+(0.49 secs)
+</code></pre>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="23.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="25.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="23.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="25.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr.min.js"></script>
+        <script src="mark.min.js"></script>
+        <script src="searcher.js"></script>
+
+        <script src="clipboard.min.js"></script>
+        <script src="highlight.js"></script>
+        <script src="book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>
