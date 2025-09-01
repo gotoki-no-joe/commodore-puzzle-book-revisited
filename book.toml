@@ -4,6 +4,9 @@ language = "ja"
 multilingual = false
 src = "src"
 
+[build]
+build-dir = "docs"
+
 [output.html]
 mathjax-support = true
 
